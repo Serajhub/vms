@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+html, body, #root { height: 100%; }
+body { background: #F9FAFB; margin: 0; font-family: 'Poppins', sans-serif; }
+.MuiTextField-root {
+  background-color: #fff;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 10px !important;
+}
+
+.MuiOutlinedInput-input {
+  height: 16px;
+  padding: 14px !important;
+}
+
+.MuiMenuItem-root {
+  font-size: 0.9rem;
+}
